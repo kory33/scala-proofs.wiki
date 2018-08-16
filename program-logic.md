@@ -68,4 +68,4 @@ The following code at [ClassicalLogicSystem.scala](https://github.com/kory33/sca
 def eliminateDoubleNegation[A](doubleNeg: ￢[￢[A]]): A = doubleNeg(a => return a)
 ```
 
-is desugared at compile-time into a code equivalent to [Scalaz's Forall implementation](https://github.com/scalaz/scalaz/blob/v7.2.25/core/src/main/scala/scalaz/Forall.scala)
+is desugared at compile-time into a code equivalent to [Scalaz's Forall implementation](https://github.com/scalaz/scalaz/blob/v7.2.25/core/src/main/scala/scalaz/Forall.scala).
