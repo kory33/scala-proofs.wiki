@@ -62,10 +62,10 @@ This is represented as `_ => Nothing` in Scala program.
 
 To enable double-negation elimination for classical logic, continuation-passing by exception handling is used.
 
-The following code at [https://github.com/kory33/scala-proofs/blob/54a49acfd907d22483a507e990f1e9612b564ed5/src/main/scala/com/github/kory33/proof/logic/propositional/ClassicalLogicSystem.scala#L13](ClassicalLogicSystem.scala)
+The following code at [ClassicalLogicSystem.scala](https://github.com/kory33/scala-proofs/blob/54a49acfd907d22483a507e990f1e9612b564ed5/src/main/scala/com/github/kory33/proof/logic/propositional/ClassicalLogicSystem.scala#L13)
 
 ```Scala
 def eliminateDoubleNegation[A](doubleNeg: ￢[￢[A]]): A = doubleNeg(a => return a)
 ```
 
-is desugared at compile-time into a code equivalent to [https://github.com/scalaz/scalaz/blob/v7.2.25/core/src/main/scala/scalaz/Forall.scala](Scalaz's Forall implementation)
+is desugared at compile-time into a code equivalent to [Scalaz's Forall implementation](https://github.com/scalaz/scalaz/blob/v7.2.25/core/src/main/scala/scalaz/Forall.scala)
