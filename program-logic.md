@@ -69,3 +69,11 @@ def eliminateDoubleNegation[A](doubleNeg: ￢[￢[A]]): A = doubleNeg(a => retur
 ```
 
 is desugared at compile-time into a code equivalent to [Scalaz's Forall implementation](https://github.com/scalaz/scalaz/blob/v7.2.25/core/src/main/scala/scalaz/Forall.scala).
+
+## Predicate Logic
+
+// TODO
+
+## Set theory
+
+// TODO
