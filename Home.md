@@ -1,1 +1,2 @@
-Welcome to the scala-proofs wiki!
+# Index
+ - [Correspondence of programs and logical proofs](program-logic)
