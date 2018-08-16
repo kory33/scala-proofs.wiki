@@ -49,9 +49,9 @@ This is represented as functional type in Scala program.
 
 ### Negation
 
-Negation (`￢`) has the following truth-table:
+Negation (`￢` / `NOT`) has the following truth-table:
 
-| A | ￢[A] |
+| A | NOT A |
 | - | -----:|
 | 0 |   1   |
 | 1 |   0   |
